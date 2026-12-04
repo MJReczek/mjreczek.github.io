@@ -1,8 +1,3 @@
-
----
-title: Image Manipulator 3000
----
-
 # Image Manipulator 3000
 
 *Java | JavaFX | CSC-1020 Coursework*
