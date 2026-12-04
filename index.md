@@ -24,9 +24,9 @@ I'm interested in expanding my technical knowledge, taking on challenging projec
 
 A desktop application for loading, editing, and applying custom filters to images.
 
----
-
 **[View Project →](image-manipulator-3000.html)**
+
+---
 
 ### Resume & Contact
 
