@@ -19,11 +19,14 @@ I'm interested in expanding my technical knowledge, taking on challenging projec
 
 ### Projects
 
-A collection of programming projects, coursework, and other work I've developed.
+#### Image Manipulator 3000
+*Java | JavaFX | CSC-1020*
 
-<!-- Add two project descriptions here once selected. -->
+A desktop application for loading, editing, and applying custom filters to images.
 
 ---
+
+**[View Project →](image-manipulator-3000.html)**
 
 ### Resume & Contact
 
