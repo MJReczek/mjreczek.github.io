@@ -28,6 +28,8 @@ A desktop application for loading, editing, and applying custom filters to image
 
 *Figma | UX Design | Human-Computer Interaction*
 
+<a href="studywise.html"><img src="assets/images/studywise.png" alt="StudyWise final home screen" width="250"></a>
+
 A mobile application prototype designed to help college students improve their study habits, motivation, and academic resilience.
 
 **[View Project →](studywise.html)**

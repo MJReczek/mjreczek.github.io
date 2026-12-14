@@ -36,6 +36,10 @@ Our team produced an interactive mobile prototype that combines academic plannin
 
 ## Project Visuals
 
+<img src="assets/images/studywise.png" alt="Final StudyWise home screen" width="300">
+
+*Final home screen of the interactive mobile prototype.*
+
 **[Explore the Figma Design](https://www.figma.com/design/44pvhr4CW3kG8Nhj0GNrp3/StudyWise-Figma)**
 
 **[View the Final Presentation](https://canva.link/ngc6o15d8xnvqyu)**
