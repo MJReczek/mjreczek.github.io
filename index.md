@@ -23,6 +23,15 @@ A desktop application for loading, editing, and applying custom filters to image
 
 **[View Project →](image-manipulator-3000.html)**
 
+
+### StudyWise
+
+*Figma | UX Design | Human-Computer Interaction*
+
+A mobile application prototype designed to help college students improve their study habits, motivation, and academic resilience.
+
+**[View Project →](studywise.html)**
+
 ---
 
 ## Resume
